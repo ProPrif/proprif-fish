@@ -1,0 +1,15 @@
+test_01_create_60 (test_kd2_faultlessness.TestFaultlessness.test_01_create_60) ... ok
+test_02_create_200 (test_kd2_faultlessness.TestFaultlessness.test_02_create_200) ... ok
+test_03_add_one (test_kd2_faultlessness.TestFaultlessness.test_03_add_one) ... ok
+test_04_add_five (test_kd2_faultlessness.TestFaultlessness.test_04_add_five) ... ok
+test_05_remove_from_three (test_kd2_faultlessness.TestFaultlessness.test_05_remove_from_three) ... ok
+test_06_remove_last (test_kd2_faultlessness.TestFaultlessness.test_06_remove_last) ... ok
+test_07_compatible (test_kd2_faultlessness.TestFaultlessness.test_07_compatible) ... ok
+test_08_incompatible (test_kd2_faultlessness.TestFaultlessness.test_08_incompatible) ... ok
+test_09_save_name (test_kd2_faultlessness.TestFaultlessness.test_09_save_name) ... ok
+test_10_save_volume (test_kd2_faultlessness.TestFaultlessness.test_10_save_volume) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.752s
+
+OK
